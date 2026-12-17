@@ -5,9 +5,11 @@ import { Link } from "react-router-dom";
 const Menu = () => {
   const [selectedMenu, setSelectedMenu] = useState(0);
   const [isProfileDropdownOpen, setIsProfileDropdownOpen] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const handleMenuClick = (index) => {
     setSelectedMenu(index);
+    setIsMobileMenuOpen(false);
   };
 
   const handleProfileClick = (index) => {
@@ -19,8 +21,21 @@ const Menu = () => {
 
   return (
     <div className="menu-container">
-      <img src="/logo.png"alt="logo"style={{ width: "50px" }} />
-      <div className="menus">
+      <div className="menu-header-mobile">
+        <img src="/logo.png" alt="logo" style={{ width: "50px" }} />
+        <button
+          type="button"
+          className="mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded={isMobileMenuOpen}
+          onClick={() => setIsMobileMenuOpen((prev) => !prev)}
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <div className={`menus ${isMobileMenuOpen ? "open" : ""}`}>
         <ul>
           <li>
             <Link

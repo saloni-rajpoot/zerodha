@@ -5,13 +5,13 @@ function Footer() {
          <footer style={{ backgroundColor: "rgb(250, 250, 250)" }}>
       <div className="container border-top mt-5">
         <div className="row mt-5">
-          <div className="col">
-            <img src="/images/logo.svg" style={{ width: "50%" }} />
-            <p>
+          <div className="col-12 col-sm-6 col-lg-3 mb-4">
+            <img src="/images/logo.svg" style={{ width: "150px", maxWidth: "100%" }} alt="Logo" />
+            <p className="mt-3">
               &copy; 2010 - 2024, Not Zerodha Broking Ltd. All rights reserved.
             </p>
           </div>
-          <div className="col">
+          <div className="col-12 col-sm-6 col-lg-3 mb-4">
             <p>Company</p>
             <a href="">About</a>
             <br />
@@ -30,7 +30,7 @@ function Footer() {
             <a href="">Zerodha cares (CSR)</a>
             <br />
           </div>
-          <div className="col">
+          <div className="col-12 col-sm-6 col-lg-3 mb-4">
             <p>Support</p>
             <a href="">Contact</a>
             <br />
@@ -43,7 +43,7 @@ function Footer() {
             <a href="">Downloads & resources</a>
             <br />
           </div>
-          <div className="col">
+          <div className="col-12 col-sm-6 col-lg-3 mb-4">
             <p>Account</p>
             <a href="">Open an account</a>
             <br />
@@ -53,7 +53,7 @@ function Footer() {
             <br />
           </div>
         </div>
-        <div className="mt-5 text-muted" style={{ fontSize: "14px" }}>
+        <div className="mt-4 pb-4 text-muted" style={{ fontSize: "14px", overflowWrap: "break-word" }}>
           <p>
             Zerodha Broking Ltd.: Member of NSE​ &​ BSE – SEBI Registration no.:
             INZ000031633 CDSL: Depository services through Zerodha Securities

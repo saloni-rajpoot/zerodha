@@ -2,21 +2,21 @@ import React from 'react'
 
 function Hero() {
     return ( 
-         <div className="container p-5 mb-5">
+         <div className="container p-3 p-md-5 mb-5">
       <div className="row text-center">
         <img
           src="/images/homeHero.png"
           alt="Hero Image"
-          className="mb-5"
+          className="mb-4 mb-md-5 img-fluid"
         />
-        <h1 className="mt-5">Invest in everything</h1>
+        <h1 className="mt-3 mt-md-5">Invest in everything</h1>
         <p>
           Online platform to invest in stocks, derivatives, mutual funds, and
           more
         </p>
         <button
           className="p-2 btn btn-primary fs-5 mb-5"
-          style={{ width: "20%", margin: "0 auto" }}
+          style={{ width: "min(220px, 100%)", margin: "0 auto" }}
         >
           Signup Now
         </button>
